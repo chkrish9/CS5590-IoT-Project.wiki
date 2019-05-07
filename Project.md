@@ -1,8 +1,8 @@
 ### Video
 https://www.youtube.com/watch?v=zg8SglUInyY&feature=youtu.be
 
-### Sources Code Sang Ly (5)
-https://github.com/Sang-Ly/IoT-Final-Project/tree/master/Sources%20Code
+### Sources Code
+https://github.com/chkrish9/CS5590-IoT-Project/tree/master/Sources%20Code
 
 
 University of Missouri – Kansas City
